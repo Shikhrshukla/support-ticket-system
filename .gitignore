@@ -1,0 +1,101 @@
+# =========================
+# GENERAL
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.vscode/
+.idea/
+*.sqlite3
+
+# =========================
+# ENV FILES (IMPORTANT)
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# PYTHON / DJANGO BACKEND
+# =========================
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Django stuff
+*.sqlite3
+db.sqlite3
+db.sqlite3-journal
+
+# Django migrations (optional, comment if needed)
+**/migrations/*
+!**/migrations/__init__.py
+
+# Static and media files
+staticfiles/
+media/
+
+# Django collectstatic
+/static/
+
+# Coverage / testing
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# Type checker
+.mypy_cache/
+.dmypy.json
+
+# =========================
+# NODE / REACT FRONTEND
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# build output
+build/
+dist/
+
+# cache
+.cache/
+.next/
+out/
+
+# Vite
+.vite/
+
+# =========================
+# REACT ENV
+# =========================
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# =========================
+# DJANGO ENV
+# =========================
+backend/.env
+backend/.env.local
+
+# =========================
+# OS FILES
+# =========================
+*.bak
+*.orig
+*.rej
